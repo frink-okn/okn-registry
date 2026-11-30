@@ -5,7 +5,8 @@ title: Wikidata
 description: Wikidata is a free and open knowledge base that can be read and edited by both humans and machines
 homepage: https://www.wikidata.org/
 sparql: https://qlever.dev/api/wikidata
-tpf: https://apps.okn.us/ldf/wikidata
+tpf: https://frink-kgf.apps.renci.org/wikidata/latest/tpf
+kgf: https://frink-kgf.apps.renci.org/wikidata
 frink-options:
   lakefs-repo: wikidata
   kgf:
