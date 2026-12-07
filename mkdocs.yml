@@ -115,7 +115,7 @@ nav:
         - Fabric: about/theme-2-projects.md  # https://www.proto-okn.net/theme-2-projects/
         - Education Gateway: about/theme-3-projects.md  # https://www.proto-okn.net/theme-3-projects/
       - Contact us: about/contact.md # https://www.proto-okn.net/contact/ (just list emails)
-      - Support Acknowledgments: about/acknowledgments.md # https://www.proto-okn.net/ "The Proto-OKN initiative is supported by the following agencies:"  
+      - Support Acknowledgments: about/acknowledgments.md # https://www.proto-okn.net/ "The Proto-OKN initiative is supported by the following agencies:" 
 site_url: https://registry.okn.us
 
 #     - Knowledge Graph (KG) Dataset Status: okn/kgstatus.md (add these links to the registry pages)

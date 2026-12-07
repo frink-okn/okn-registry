@@ -98,10 +98,6 @@ kgs:
     OKN graphs
   frink-options:
     documentation-path: okn-void
-    kgf:
-      semantics:
-        prefixes:
-          okn-kg: https://purl.org/okn/frink/kg/
     lakefs-repo: okn-void
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535091
   homepage: https://registry.okn.us/registry/kgs/okn-void/
@@ -174,12 +170,13 @@ kgs:
           - http://www.w3.org/2004/02/skos/core#altLabel
     lakefs-repo: wikidata
   homepage: https://www.wikidata.org/
+  kgf: https://frink-kgf.apps.renci.org/wikidata
   license: https://creativecommons.org/publicdomain/zero/1.0/
   shortname: wikidata
   sparql: https://qlever.dev/api/wikidata
   template: overrides/kg.html
   title: Wikidata
-  tpf: https://apps.okn.us/ldf/wikidata
+  tpf: https://frink-kgf.apps.renci.org/wikidata/latest/tpf
 - contact:
     email: chenc@udel.edu
     github: chenchuming
@@ -250,6 +247,7 @@ kgs:
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2333834
   homepage: https://idir.sockg.org/
   kgf: https://apps.okn.us/kgf/sockg
+  license: https://creativecommons.org/licenses/by/4.0/
   shortname: sockg
   sparql: https://apps.okn.us/sockg/sparql
   stats: https://registry.okn.us/kg-stats/soc-kg
@@ -281,6 +279,7 @@ kgs:
     lakefs-repo: climatepub4-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2333789
   kgf: https://apps.okn.us/kgf/climatemodelskg
+  license: https://creativecommons.org/licenses/by/4.0/
   shortname: climatemodelskg
   sparql: https://apps.okn.us/climatemodelskg/sparql
   stats: https://registry.okn.us/kg-stats/climate-kg
@@ -912,9 +911,6 @@ kgs:
   - email: asu@scripps.edu
     github: andrewsu
     label: Andrew Su
-  - email: plwhetzel@gmail.com
-    github: twhetzel
-    label: Trish Whetzel
   description: "The nde (NIAID Data Ecosystem) knowledge graph is a dataset-discovery\
     \ index for finding biomedical research datasets \u2014 including gene-expression\
     \ / transcriptomics data (RNA-seq, microarray, single-cell / single-nucleus),\
@@ -994,12 +990,21 @@ kgs:
     untyped relations and citation records, as SKOS/Dublin Core/schema.org RDF.
   frink-options:
     documentation-path: cognitive-kb
+    kgf:
+      semantics:
+        authoritative_namespaces:
+        - cognitive-kb
+        prefixes:
+          cognitive-kb: https://purl.org/okn/frink/kg/cognitive-kb/
     lakefs-repo: cognitive-kb
   homepage: https://github.com/ActiveInferenceInstitute/cognitive
+  kgf: https://apps.okn.us/kgf/cognitive-kb
   shortname: cognitive-kb
+  sparql: https://apps.okn.us/cognitive-kb/sparql
   stats: https://registry.okn.us/kg-stats/cognitive-kb
   template: overrides/kg.html
   title: Cognitive Active Inference knowledge base
+  tpf: https://apps.okn.us/kgf/cognitive-kb/latest/tpf
 - contacts:
   - email: danny.e.oneal@gmail.com
     github: danny-oneal
@@ -1186,6 +1191,7 @@ kgs:
   - https://reporter.nih.gov/project-details/11327746
   homepage: https://cfdeknowledge.org/
   kgf: https://apps.okn.us/kgf/digcfdekg
+  license: https://creativecommons.org/licenses/by/4.0/
   shortname: digcfdekg
   sparql: https://apps.okn.us/digcfdekg/sparql
   stats: https://registry.okn.us/kg-stats/digcfdekg
@@ -1235,6 +1241,7 @@ kgs:
     lakefs-repo: glygenkg
   funding: https://reporter.nih.gov/project-details/10494610
   homepage: https://www.glygen.org/
+  kgf: https://apps.okn.us/kgf/glygenkg
   license: https://creativecommons.org/licenses/by/4.0/
   shortname: glygenkg
   sparql: https://apps.okn.us/glygenkg/sparql
@@ -1264,6 +1271,7 @@ kgs:
   funding:
   - https://reporter.nih.gov/project-details/11384758
   kgf: https://apps.okn.us/kgf/rdkg
+  license: https://creativecommons.org/licenses/by/4.0/
   shortname: rdkg
   sparql: https://apps.okn.us/rdkg/sparql
   template: overrides/kg.html
@@ -1393,6 +1401,32 @@ kgs:
   title: SAWGraph PFAS KG
   tpf: https://apps.okn.us/kgf/sawgraph/latest/tpf
 - contacts:
+  - email: margarita.bel@princeton.edu
+    github: across-stars
+    label: Margarita Belova
+  description: Diabetes-related biomedical knowledge graph extracted from PubMed Central
+    abstracts with GraphMERT, with per-triple provenance.
+  frink-options:
+    documentation-path: graphmert-diabetes
+    kgf:
+      semantics:
+        authoritative_namespaces:
+        - gm
+        prefixes:
+          gm: https://w3id.org/graphmert/diabetes/
+        roles:
+          label:
+          - http://www.w3.org/2000/01/rdf-schema#label
+          - http://www.w3.org/2004/02/skos/core#altLabel
+    lakefs-repo: graphmert-diabetes
+  funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2216746
+  homepage: https://openreview.net/forum?id=tnXSdDhvqc
+  license: https://creativecommons.org/licenses/by/4.0/
+  shortname: graphmert-diabetes
+  stats: https://registry.okn.us/kg-stats/graphmert-diabetes
+  template: overrides/kg.html
+  title: GraphMERT Diabetes KG
+- contacts:
   - email: pmcneely@gwu.edu
     github: pmcneely
     label: Patrick McNeely
@@ -1451,11 +1485,13 @@ kgs:
     lakefs-repo: fda-tobacco-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535091
   homepage: https://github.com/medical-device-design/FDA-kg
+  kgf: https://apps.okn.us/kgf/fda-tobacco-kg
   license: https://creativecommons.org/publicdomain/zero/1.0/
   shortname: fda-tobacco-kg
   stats: https://registry.okn.us/kg-stats/fda-tobacco-kg
   template: overrides/kg.html
   title: FDA Tobacco Knowledge Graph
+  tpf: https://apps.okn.us/kgf/fda-tobacco-kg/latest/tpf
 - contacts:
   - email: roche0619@outlook.com
     github: Roche619
@@ -1537,11 +1573,13 @@ kgs:
     lakefs-repo: fda-animal-health-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535091
   homepage: https://github.com/medical-device-design/FDA-kg
+  kgf: https://apps.okn.us/kgf/fda-animal-health-kg
   license: https://creativecommons.org/publicdomain/zero/1.0/
   shortname: fda-animal-health-kg
   stats: https://registry.okn.us/kg-stats/fda-animal-health-kg
   template: overrides/kg.html
   title: FDA Animal Health Knowledge Graph
+  tpf: https://apps.okn.us/kgf/fda-animal-health-kg/latest/tpf
 - contacts:
   - email: roche0619@outlook.com
     github: Roche619
@@ -1567,11 +1605,13 @@ kgs:
     lakefs-repo: fda-food-cosmetic-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535091
   homepage: https://github.com/medical-device-design/FDA-kg
+  kgf: https://apps.okn.us/kgf/fda-food-cosmetic-kg
   license: https://creativecommons.org/publicdomain/zero/1.0/
   shortname: fda-food-cosmetic-kg
   stats: https://registry.okn.us/kg-stats/fda-food-cosmetic-kg
   template: overrides/kg.html
   title: FDA Food and Cosmetic Knowledge Graph
+  tpf: https://apps.okn.us/kgf/fda-food-cosmetic-kg/latest/tpf
 - contacts:
   - email: roche0619@outlook.com
     github: Roche619
@@ -1596,11 +1636,13 @@ kgs:
     lakefs-repo: fda-compliance-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535091
   homepage: https://github.com/medical-device-design/FDA-kg
+  kgf: https://apps.okn.us/kgf/fda-compliance-kg
   license: https://creativecommons.org/publicdomain/zero/1.0/
   shortname: fda-compliance-kg
   stats: https://registry.okn.us/kg-stats/fda-compliance-kg
   template: overrides/kg.html
   title: FDA Compliance Knowledge Graph
+  tpf: https://apps.okn.us/kgf/fda-compliance-kg/latest/tpf
 - contacts:
   - email: roche0619@outlook.com
     github: Roche619
@@ -1624,11 +1666,13 @@ kgs:
     lakefs-repo: fda-substance-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535091
   homepage: https://github.com/medical-device-design/FDA-kg
+  kgf: https://apps.okn.us/kgf/fda-substance-kg
   license: https://creativecommons.org/publicdomain/zero/1.0/
   shortname: fda-substance-kg
   stats: https://registry.okn.us/kg-stats/fda-substance-kg
   template: overrides/kg.html
   title: FDA Substance Knowledge Graph
+  tpf: https://apps.okn.us/kgf/fda-substance-kg/latest/tpf
 - contacts:
   - email: shirlystephen@ucsb.edu
     github: shirlysteph
