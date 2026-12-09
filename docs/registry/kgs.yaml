@@ -342,6 +342,7 @@ kgs:
     lakefs-repo: rural-kg
   funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2333836
   kgf: https://apps.okn.us/kgf/ruralkg
+  license: https://creativecommons.org/licenses/by/4.0/
   shortname: ruralkg
   sparql: https://apps.okn.us/ruralkg/sparql
   stats: https://registry.okn.us/kg-stats/rural-kg
