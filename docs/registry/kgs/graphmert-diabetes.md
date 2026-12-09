@@ -6,6 +6,7 @@ description: Diabetes-related biomedical knowledge graph extracted from PubMed C
 stats: https://registry.okn.us/kg-stats/graphmert-diabetes
 homepage: https://openreview.net/forum?id=tnXSdDhvqc
 funding: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2216746
+sparql: https://apps.okn.us/graphmert-diabetes/sparql
 frink-options:
   lakefs-repo: graphmert-diabetes
   documentation-path: graphmert-diabetes
