@@ -1,65 +1,116 @@
-triples: 4754593
-distinct_subjects: 1238421
-distinct_objects: 1328357
+triples: 4813897
+distinct_subjects: 1254100
+distinct_objects: 1347684
 properties: 18
-classes: 1
-last_checked: '2026-11-10'
+classes: 2
+last_checked: '2026-12-16'
 class_partitions:
 - uri: http://rdfs.org/ns/void#Dataset
   label: void:Dataset
-  count: 1238421
+  count: 1254100
+- uri: http://rdfs.org/ns/void#Dataset
+  label: void:Dataset
+  count: 1252551
 property_partitions:
 - uri: http://rdfs.org/ns/void#triples
   label: void:triples
-  count: 1238421
+  count: 1254100
 - uri: http://www.w3.org/1999/02/22-rdf-syntax-ns#type
   label: rdf:type
-  count: 1238421
+  count: 1254100
+- uri: http://rdfs.org/ns/void#triples
+  label: void:triples
+  count: 1252551
+- uri: http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+  label: rdf:type
+  count: 1252551
 - uri: http://ldf.fi/void-ext#objectClassPartition
   label: void-ext:objectClassPartition
-  count: 732966
+  count: 737810
+- uri: http://ldf.fi/void-ext#objectClassPartition
+  label: void-ext:objectClassPartition
+  count: 737058
 - uri: http://rdfs.org/ns/void#class
   label: void:class
-  count: 533698
+  count: 535090
+- uri: http://rdfs.org/ns/void#class
+  label: void:class
+  count: 534398
 - uri: http://rdfs.org/ns/void#property
   label: void:property
-  count: 490951
+  count: 497910
 - uri: http://rdfs.org/ns/void#propertyPartition
   label: void:propertyPartition
-  count: 490951
+  count: 497910
+- uri: http://rdfs.org/ns/void#property
+  label: void:property
+  count: 497351
+- uri: http://rdfs.org/ns/void#propertyPartition
+  label: void:propertyPartition
+  count: 497351
 - uri: http://ldf.fi/void-ext#datatype
   label: void-ext:datatype
-  count: 8715
+  count: 12262
 - uri: http://ldf.fi/void-ext#datatypePartition
   label: void-ext:datatypePartition
-  count: 8715
+  count: 12262
+- uri: http://ldf.fi/void-ext#datatype
+  label: void-ext:datatype
+  count: 12080
+- uri: http://ldf.fi/void-ext#datatypePartition
+  label: void-ext:datatypePartition
+  count: 12080
 - uri: http://rdfs.org/ns/void#classPartition
   label: void:classPartition
-  count: 5066
+  count: 5365
 - uri: http://rdfs.org/ns/void#entities
   label: void:entities
-  count: 5066
+  count: 5365
+- uri: http://rdfs.org/ns/void#classPartition
+  label: void:classPartition
+  count: 5311
+- uri: http://rdfs.org/ns/void#entities
+  label: void:entities
+  count: 5311
 - uri: http://ldf.fi/void-ext#language
   label: void-ext:language
-  count: 678
+  count: 698
 - uri: http://ldf.fi/void-ext#languagePartition
   label: void-ext:languagePartition
-  count: 678
+  count: 698
 - uri: http://rdfs.org/ns/void#distinctObjects
   label: void:distinctObjects
-  count: 45
+  count: 55
 - uri: http://rdfs.org/ns/void#distinctSubjects
   label: void:distinctSubjects
-  count: 45
+  count: 55
 - uri: http://rdfs.org/ns/void#properties
   label: void:properties
-  count: 45
+  count: 55
 - uri: http://purl.org/dc/terms/modified
   label: dct:modified
-  count: 44
+  count: 54
 - uri: http://purl.org/pav/lastUpdatedOn
   label: pav:lastUpdatedOn
-  count: 44
+  count: 54
 - uri: http://purl.org/pav/version
   label: pav:version
-  count: 44
+  count: 54
+- uri: http://rdfs.org/ns/void#distinctObjects
+  label: void:distinctObjects
+  count: 53
+- uri: http://rdfs.org/ns/void#distinctSubjects
+  label: void:distinctSubjects
+  count: 53
+- uri: http://rdfs.org/ns/void#properties
+  label: void:properties
+  count: 53
+- uri: http://purl.org/dc/terms/modified
+  label: dct:modified
+  count: 52
+- uri: http://purl.org/pav/lastUpdatedOn
+  label: pav:lastUpdatedOn
+  count: 52
+- uri: http://purl.org/pav/version
+  label: pav:version
+  count: 52
