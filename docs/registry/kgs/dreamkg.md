@@ -12,7 +12,7 @@ frink-options:
   lakefs-repo: dream-kg
   documentation-path: dream-kg
 contact:
-  email: yuzhou.chen@temple.edu  
+  email: yuzhou.chen@ucr.edu
   github: "yuzhouguangc"
   label: "Yuzhou Chen"
 license: "https://creativecommons.org/licenses/by/4.0/"
