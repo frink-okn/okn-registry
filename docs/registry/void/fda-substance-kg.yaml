@@ -3,7 +3,7 @@ distinct_subjects: 7642457
 distinct_objects: 16118312
 properties: 196
 classes: 57
-last_checked: '2026-12-16'
+last_checked: '2026-12-26'
 class_partitions:
 - uri: https://bmedesign.org/fda-substance-kg/ns/GsrsSites
   label: GsrsSites
